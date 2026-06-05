@@ -1,0 +1,9 @@
+{
+  "id": "finance-balance-sheet",
+  "name": "Finance Balance Sheet",
+  "version": "0.0.2",
+  "minAppVersion": "1.8.0",
+  "author": "Jirushi",
+  "description": "Source-customizable finance balance sheets w/ account tracking and counters for petty income, cash registers, etc.",
+  "isDesktopOnly": false
+}
